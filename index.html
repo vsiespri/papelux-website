@@ -827,38 +827,18 @@
       box-shadow: var(--card-shadow-hover);
     }
 
-    /* GOL: próximo lanzamiento, estética de "deshabilitado" */
-    .product-card.soon {
-      background: var(--off-white);
-      border: 1px dashed #C5CFD6;
-      box-shadow: none;
+    /* GOL: línea Papelux, misma paleta que Institucional */
+    .gol .product-img-area { border-bottom: 4px solid var(--teal); }
+    .gol .product-badge { background: var(--teal-dark); }
+    .gol .product-type { color: var(--teal-dark); }
+    .gol .feature-tag { background: var(--teal-pale); color: var(--teal-dark); }
+    .gol .product-cta {
+      background: var(--teal-dark);
+      box-shadow: 0 4px 16px rgba(11,122,140,.3);
     }
-    .soon .product-img-area {
-      background: var(--off-white);
-      border-bottom: 1px dashed #C5CFD6;
-    }
-    .soon .product-img-area img {
-      filter: grayscale(1);
-      opacity: .45;
-    }
-    .soon .product-badge { background: #6B7A86; }
-    .soon .product-type { color: #6B7A86; }
-    .soon .product-name { color: #5B6873; }
-    .soon .product-desc { color: #5B6873; }
-    .soon-pill {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: .5rem;
-      background: #E3E8EC;
-      color: #4E5B66;
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: .9rem;
-      padding: .75rem 1.5rem;
-      border-radius: 99px;
-      margin-top: 1rem;
-      cursor: default;
+    .product-card.gol:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--card-shadow-hover);
     }
 
     @media (max-width: 900px) {
@@ -1551,11 +1531,15 @@
                   <div class="hero-carousel-slide slide-fit">
                     <img src="assets/brand/papelux-producto-institucional.png" alt="Bolsón Papelux Institucional junto al pack de EcoLux" />
                   </div>
+                  <div class="hero-carousel-slide">
+                    <img src="assets/brand/papelux-producto-gol-pack.jpg" alt="Pack familiar de 8 rollos de papel higiénico GOL sobre la mesada de un baño" />
+                  </div>
                 </div>
                 <div class="hero-carousel-dots" id="heroDots">
                   <button class="hero-carousel-dot active" onclick="goToSlide(0)" aria-label="Ver imagen 1"></button>
                   <button class="hero-carousel-dot" onclick="goToSlide(1)" aria-label="Ver imagen 2"></button>
                   <button class="hero-carousel-dot" onclick="goToSlide(2)" aria-label="Ver imagen 3"></button>
+                  <button class="hero-carousel-dot" onclick="goToSlide(3)" aria-label="Ver imagen 4"></button>
                 </div>
               </div>
             </div>
@@ -1641,19 +1625,29 @@
           </div>
         </div>
 
-        <!-- Card 3: GOL (próximo lanzamiento, no disponible todavía) -->
-        <div class="product-card soon reveal reveal-delay-2" aria-label="GOL, próximo lanzamiento">
-          <div class="product-img-area">
-            <img src="img/cocina-logo-gol.jpeg" alt="GOL — Papel higiénico y rollo de cocina" class="product-logo-fallback" />
-            <div class="product-badge">Próximamente</div>
+        <!-- Card 3: GOL (papel higiénico, hoja simple) -->
+        <div class="product-card gol reveal reveal-delay-2">
+          <div class="product-img-area has-photo">
+            <img src="assets/brand/papelux-producto-gol-pack.jpg" alt="Pack familiar de 8 rollos de papel higiénico GOL con bolsa-manija" class="product-photo" />
+            <div class="product-badge">Disponible</div>
           </div>
           <div class="product-info">
-            <div class="product-type">Papel Higiénico y Rollo de Cocina</div>
+            <div class="product-type">Papel Higiénico</div>
             <div class="product-name">GOL</div>
             <p class="product-desc">
-              Estamos preparando esta línea. Muy pronto, novedades.
+              Papel higiénico de toda la familia argentina. Hoja simple de papel
+              virgen blanco, con una innovadora bolsa con manija para transportarlo fácil.
             </p>
-            <div class="soon-pill">⏳ Próximo lanzamiento</div>
+            <div class="product-features">
+              <span class="feature-tag">🤍 Papel virgen blanco</span>
+              <span class="feature-tag">Hoja simple</span>
+              <span class="feature-tag">Pack x8</span>
+              <span class="feature-tag">🛍️ Con bolsa-manija</span>
+            </div>
+            <a href="https://api.whatsapp.com/send?phone=5491130321149&amp;text=Hola%20Papelux!%20%F0%9F%91%8B%20Quiero%20consultar%20por%20GOL"
+               class="product-cta" target="_blank" rel="noopener">
+              💬 Consultá precio
+            </a>
           </div>
         </div>
       </div>
